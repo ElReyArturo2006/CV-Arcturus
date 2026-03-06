@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Edwin Arturo Rebollar Contreras — Va pa´ ingeniero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/animations.css"/>
+</head>
+<body>
+
+  <!-- Cursor personalizado -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Fondo animado -->
+  <div class="bg-grid"></div>
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+
+  <!-- ===== HEADER / HERO ===== -->
+  <header class="hero" id="hero">
+    <div class="hero-inner">
+      <div class="hero-photo-wrap">
+        <div class="photo-ring"></div>
+        <img src="assets/arturo.jpg" alt="Edwin Arturo Rebollar Contreras" class="hero-photo" id="heroPhoto" />
+        <div class="photo-badge">
+          <span class="badge-dot"></span>
+          Disponible
+        </div>
+      </div>
+
+      <div class="hero-text">
+        <p class="hero-eyebrow reveal-up delay-1">Programador En Proceso</p>
+        <h1 class="hero-name reveal-up delay-2">
+          <span>Edwin Arturo</span><br>
+          <span class="name-accent">Rebollar Contreras</span>
+        </h1>
+        <p class="hero-sub reveal-up delay-3">Estudiante de Ingenieria - Actor - Streamer · Atlacomulco, México</p>
+        <p class="hero-bio reveal-up delay-4">
+          Futuro ingeniero en proceso con gran dote para la programacion basica y diseño web.
+          Apasionado por el desarrollo de software, con experiencia en proyectos académicos y personales utilizando tecnologías como
+          <strong>JavaScript</strong>, <strong>React</strong>, <strong>PHP</strong>, <strong>Python</strong> y <strong>SQL</strong>.
+        </p>
+        <div class="hero-links reveal-up delay-5">
+          <a href="mailto:rebollaredwin82@email.com" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+            Contactar
+          </a>
+          <a href="https://github.com/ElReyArturo2006" target="_blank" class="btn btn-ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.13 3 .4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="#" class="btn btn-ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Descargar CV
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nav Pills -->
+    <nav class="section-nav" id="sectionNav">
+      <button class="nav-pill active" data-section="proyectos">Proyectos</button>
+      <button class="nav-pill" data-section="habilidades">Habilidades</button>
+      <button class="nav-pill" data-section="ocupaciones">Ocupaciones</button>
+      <button class="nav-pill" data-section="educacion">Educación</button>
+      <button class="nav-pill" data-section="contacto">Contacto</button>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-content">
+
+    <!-- PROYECTOS -->
+    <section class="section" id="proyectos">
+      <div class="section-header">
+        <span class="section-tag">02 / Proyectos</span>
+        <h2 class="section-title">Lo que he <em>construido</em></h2>
+      </div>
+
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="api">API / Backend</button>
+      </div>
+
+      <div class="cards-grid" id="projectsGrid">
+
+        <article class="project-card" data-tags="fullstack api" data-aos>
+          <div class="card-glow"></div>
+          <div class="card-header">
+            <div class="card-icon">🥵</div>
+            <div class="card-meta">
+              <span class="card-date">2024-09 · 2025-07</span>
+              <span class="card-badge badge-featured">Destacado</span>
+            </div>
+          </div>
+          <h3 class="card-title">Sistema Login</h3>
+          <p class="card-subtitle">Aplicación Web de Autenticación de Usuarios</p>
+          <p class="card-desc">
+            Plataforma parcialmente completa para el inicio de sesión de usuarios.
+            Calificada con un <strong>9.5</strong>. Sistema de autenticación en PHP con MySQL.
+          </p>
+          <div class="card-stack">
+            <span class="tag">Python</span>
+            <span class="tag">Django</span>
+            <span class="tag">React</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Heroku</span>
+          </div>
+          <div class="card-achievement">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Nada xd
+          </div>
+          <div class="card-footer">
+            <a href="https://github.com/ElReyArturo2006/sistema_login.github.io" class="card-link">Ver proyecto →</a>
+            <a href="#" class="card-link card-link-gh">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.13 3 .4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card" data-tags="fullstack api frontend" data-aos>
+          <div class="card-glow"></div>
+          <div class="card-header">
+            <div class="card-icon">🎬</div>
+            <div class="card-meta">
+              <span class="card-date">2024-03 · Actualmente</span>
+              <span class="card-badge badge-active">En curso</span>
+            </div>
+          </div>
+          <h3 class="card-title">CV Digital</h3>
+          <p class="card-subtitle">Proyecto personal</p>
+          <p class="card-desc">
+            App web para presentar mi informacion para una chamba.
+          </p>
+          <div class="card-stack">
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML5/CSS3</span>
+            <span class="tag">TMDb API</span>
+            <span class="tag">Local Storage</span>
+            <span class="tag">Git</span>
+          </div>
+          <div class="card-achievement">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Diseño responsive con CSS Grid
+          </div>
+          <div class="card-footer">
+            <a href="https://github.com/ElReyArturo2006/CV-Arcturus" class="card-link">Ver proyecto →</a>
+            <a href="#" class="card-link card-link-gh">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.13 3 .4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card project-card--add" data-tags="all" data-aos>
+          <div class="add-icon">+</div>
+          <p>Próximo proyecto</p>
+          <span>Pokedex con API</span>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="section" id="habilidades">
+      <div class="section-header">
+        <span class="section-tag">03 / Habilidades</span>
+        <h2 class="section-title">Mi <em>stack</em> técnico</h2>
+      </div>
+
+      <div class="skills-tabs" id="skillsTabs">
+        <button class="skill-tab active" data-tab="tech">Tecnologías</button>
+        <button class="skill-tab" data-tab="tools">Herramientas</button>
+        <button class="skill-tab" data-tab="idiomas">Idiomas</button>
+        <button class="skill-tab" data-tab="soft">Soft Skills</button>
+      </div>
+
+      <div class="skills-panel active" id="tab-tech">
+        <div class="skills-grid">
+          <div class="skill-item" data-level="20" data-aos>
+            <div class="skill-info"><span>Python (Basico, Flask)</span><span class="skill-pct">20%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target: 20%"></div></div>
+          </div>
+          <div class="skill-item" data-level="25" data-aos>
+            <div class="skill-info"><span>PHP (Basico, Laravel)</span><span class="skill-pct">25%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target: 25%"></div></div>
+          </div>
+          <div class="skill-item" data-level="20" data-aos>
+            <div class="skill-info"><span>JavaScript (React, Node.js)</span><span class="skill-pct">20%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target: 20%"></div></div>
+          </div>
+          <div class="skill-item" data-level="30" data-aos>
+            <div class="skill-info"><span>HTML5 & CSS3</span><span class="skill-pct">30%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target: 30%"></div></div>
+          </div>
+          <div class="skill-item" data-level="20" data-aos>
+            <div class="skill-info"><span>SQL (SQLServer, MySQL)</span><span class="skill-pct">20%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target: 20%"></div></div>
+          </div>
+          <div class="skill-item" data-level="65" data-aos>
+            <div class="skill-info"><span>Diseño de APIs REST</span><span class="skill-pct">5%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target: 5%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-panel" id="tab-tools">
+        <div class="tools-bubbles">
+          <div class="tool-bubble" data-aos><span>Git</span></div>
+          <div class="tool-bubble" data-aos><span>GitHub</span></div>
+          <div class="tool-bubble" data-aos><span>VS Code</span></div>
+          <div class="tool-bubble" data-aos><span>Xampp</span></div>
+          <div class="tool-bubble" data-aos><span>Canva</span></div>
+          <div class="tool-bubble" data-aos><span>npm / pip</span></div>
+          <div class="tool-bubble" data-aos><span>Figma</span></div>
+        </div>
+        <p class="tools-note">* Actualmente aprendiendo porque estoy chiquito</p>
+      </div>
+
+      <div class="skills-panel" id="tab-idiomas">
+        <div class="lang-cards">
+          <div class="lang-card" data-aos>
+            <div class="lang-flag">ES</div>
+            <div class="lang-info">
+              <h4>Español</h4>
+              <p>Nativo</p>
+            </div>
+            <div class="lang-stars">
+              <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star full">★</span>
+            </div>
+          </div>
+          <div class="lang-card" data-aos>
+            <div class="lang-flag">EN</div>
+            <div class="lang-info">
+              <h4>Inglés</h4>
+              <p>Intermedio · B2</p>
+            </div>
+            <div class="lang-stars">
+              <span class="star full">★</span><span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span><span class="star empty">★</span>
+            </div>
+          </div>
+          <div class="lang-card" data-aos>
+            <div class="lang-flag">SU</div>
+            <div class="lang-info">
+              <h4>Sueco</h4>
+              <p>Basico · A1</p>
+            </div>
+            <div class="lang-stars">
+              <span class="star full">★</span><span class="star full">★</span><span class="star empty">★</span><span class="star empty">★</span><span class="star empty">★</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-panel" id="tab-soft">
+        <div class="soft-grid">
+          <div class="soft-card" data-aos>
+            <div class="soft-icon">🧩</div>
+            <h4>Resolución de Problemas</h4>
+            <p>Enfoque analítico ante desafíos técnicos complejos</p>
+          </div>
+          <div class="soft-card" data-aos>
+            <div class="soft-icon">📚</div>
+            <h4>Aprendizaje Continuo</h4>
+            <p>Siempre estudiando nuevas tecnologías y frameworks</p>
+          </div>
+          <div class="soft-card" data-aos>
+            <div class="soft-icon">🤝</div>
+            <h4>Trabajo en Equipo</h4>
+            <p>Comunicación clara y colaboración efectiva</p>
+          </div>
+          <div class="soft-card" data-aos>
+            <div class="soft-icon">⚡</div>
+            <h4>Código Limpio</h4>
+            <p>Comprometido con buenas prácticas y legibilidad</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OCUPACIONES -->
+    <section class="section" id="ocupaciones">
+      <div class="section-header">
+        <span class="section-tag">04 / Ocupaciones</span>
+        <h2 class="section-title">Áreas de <em>interés</em></h2>
+      </div>
+
+      <div class="occ-timeline">
+        <div class="occ-item occ-item--active" data-aos>
+          <div class="occ-dot"></div>
+          <div class="occ-card">
+            <span class="occ-period">2024-03 → Actualmente</span>
+            <h3>Canal de Youtube</h3>
+            <p>Gameplays y Curiosidades frikis</p>
+            <div class="occ-tags">
+              <span class="tag">Gaming</span>
+              <span class="tag">Observación</span>
+            </div>
+          </div>
+        </div>
+        <div class="occ-item" data-aos>
+          <div class="occ-dot"></div>
+          <div class="occ-card">
+            <span class="occ-period">2024-09 → Actualmente</span>
+            <h3>Proyecto Escolar</h3>
+            <p>Universidad Politecnica del Valle de Toluca</p>
+            <div class="occ-tags">
+              <span class="tag">VS Code</span>
+              <span class="tag">React</span>
+              <span class="tag">MySQL</span>
+            </div>
+          </div>
+        </div>
+        <div class="occ-item" data-aos>
+          <div class="occ-dot"></div>
+          <div class="occ-card">
+            <span class="occ-period">2021-01 → 2024-06</span>
+            <h3>Formación Preparatoria</h3>
+            <p>Centro de Bachillerato Tecnologico Agropecuario 128. Tecnico en Ofimatica.</p>
+            <div class="occ-tags">
+              <span class="tag">Ofimatica</span>
+              <span class="tag">Basico en HTML</span>
+              <span class="tag">Bases de datos</span>
+            </div>
+          </div>
+        </div>
+        <div class="occ-item" data-aos>
+          <div class="occ-dot"></div>
+          <div class="occ-card">
+            <span class="occ-period">2020-09 → 2023-07</span>
+            <h3>Actor de Teatro - Futuro Actor de Cine</h3>
+            <p>Academia de musica y arte Yamaha Atlacomulco. Formación en actuación y técnica teatral.</p>
+            <div class="occ-tags">
+              <span class="tag">Teatro</span>
+              <span class="tag">Actuación</span>
+              <span class="tag">Arte</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCACIÓN -->
+    <section class="section" id="educacion">
+      <div class="section-header">
+        <span class="section-tag">05 / Educación</span>
+        <h2 class="section-title">Mi <em>formación</em></h2>
+      </div>
+
+      <div class="edu-cards">
+        <div class="edu-card" data-aos>
+          <div class="edu-icon">🎓</div>
+          <div class="edu-body">
+            <span class="edu-period">2025 – Actualmente</span>
+            <h3>Grado en Ingeniería en Tecnologias de la Informacion</h3>
+            <p class="edu-org">Universidad Politecnica del Valle de Toluca</p>
+            <p>Formación integral en desarrollo de software, bases de datos, algoritmos, redes y arquitectura de sistemas.</p>
+          </div>
+          <div class="edu-score">TFG: <strong>9.5</strong></div>
+        </div>
+        <div class="edu-card" data-aos>
+          <div class="edu-icon">🐍</div>
+          <div class="edu-body">
+            <span class="edu-period">Ene – Jun 2023</span>
+            <h3>Artes escenicas</h3>
+            <p class="edu-org">Academia de musica y arte Yamaha Atlacomulco</p>
+            <p>Formación en actuación y técnica teatral.</p>
+          </div>
+          <div class="edu-score">✓</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section" id="contacto">
+      <div class="section-header">
+        <span class="section-tag">06 / Contacto</span>
+        <h2 class="section-title">Trabajemos <em>juntos</em></h2>
+      </div>
+
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <a href="mailto:pablo.ruiz.dev@email.com" class="contact-item" data-aos>
+            <div class="contact-icon">✉️</div>
+            <div>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">rebollaredwin82@gmail.com</span>
+            </div>
+          </a>
+          <a href="tel:+34611223344" class="contact-item" data-aos>
+            <div class="contact-icon">📞</div>
+            <div>
+              <span class="contact-label">Teléfono</span>
+              <span class="contact-value">+52 7203751091</span>
+            </div>
+          </a>
+          <div class="contact-item" data-aos>
+            <div class="contact-icon">📍</div>
+            <div>
+              <span class="contact-label">Dirección</span>
+              <span class="contact-value">Santa Teresa 22, San Martin, Atlacomulco</span>
+            </div>
+          </div>
+          <a href="https://github.com/ElReyArturo2006" target="_blank" class="contact-item" data-aos>
+            <div class="contact-icon">💻</div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">https://github.com/ElReyArturo2006</span>
+            </div>
+          </a>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" placeholder="Tu nombre" required />
+            <label>Nombre</label>
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Tu email" required />
+            <label>Email</label>
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Tu mensaje" rows="4" required></textarea>
+            <label>Mensaje</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Enviar mensaje
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Diseñado & desarrollado por <strong>Edwin Arturo Rebollar Contreras</strong> · 2026</p>
+    <p class="footer-sub">Disponible para incorporación inmediata a medio tiempo.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

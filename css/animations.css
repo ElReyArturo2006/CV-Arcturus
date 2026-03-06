@@ -1,0 +1,218 @@
+/* =========================================
+   CV Pablo Ruíz Méndez — animations.css
+   ========================================= */
+
+/* ===== KEYFRAMES ===== */
+
+@keyframes floatGlow {
+  from { transform: translate(0, 0) scale(1); }
+  to   { transform: translate(30px, -40px) scale(1.1); }
+}
+
+@keyframes rotateSlow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.5; transform: scale(1.3); }
+}
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes borderFlow {
+  0%, 100% { border-color: rgba(0,212,255,0.2); }
+  50%       { border-color: rgba(0,212,255,0.6); }
+}
+
+@keyframes cardEntrance {
+  from { opacity: 0; transform: translateY(40px) scale(0.96); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes dotBlink {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(57,211,83,0.6); }
+  50%       { box-shadow: 0 0 0 6px rgba(57,211,83,0); }
+}
+
+/* ===== REVEAL ANIMATIONS ===== */
+
+.reveal-up {
+  opacity: 0;
+  animation: fadeSlideUp 0.7s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.25s; }
+.delay-3 { animation-delay: 0.4s; }
+.delay-4 { animation-delay: 0.55s; }
+.delay-5 { animation-delay: 0.7s; }
+
+/* ===== SCROLL REVEAL (JS adds .visible) ===== */
+
+[data-aos] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+[data-aos].visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger children automatically */
+[data-aos]:nth-child(1) { transition-delay: 0.05s; }
+[data-aos]:nth-child(2) { transition-delay: 0.15s; }
+[data-aos]:nth-child(3) { transition-delay: 0.25s; }
+[data-aos]:nth-child(4) { transition-delay: 0.35s; }
+[data-aos]:nth-child(5) { transition-delay: 0.45s; }
+[data-aos]:nth-child(6) { transition-delay: 0.55s; }
+[data-aos]:nth-child(7) { transition-delay: 0.65s; }
+[data-aos]:nth-child(8) { transition-delay: 0.75s; }
+
+/* ===== PAGE LOAD ===== */
+
+.hero-photo {
+  animation: scaleIn 0.8s 0.3s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+/* ===== SHIMMER LOADING EFFECT (skeleton) ===== */
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255,255,255,0.03) 0%,
+    rgba(0,212,255,0.08) 50%,
+    rgba(255,255,255,0.03) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+/* ===== CARD HOVER TILT ===== */
+
+.project-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* ===== SKILL BAR GLOW ===== */
+
+.skill-fill {
+  box-shadow: 0 0 10px rgba(0,212,255,0.4);
+}
+
+/* ===== OCC TIMELINE ACTIVE ITEM ===== */
+
+.occ-item--active .occ-dot {
+  animation: dotBlink 2s ease-in-out infinite;
+}
+
+/* ===== BADGE PULSE ===== */
+
+.badge-dot {
+  animation: pulse 2s ease-in-out infinite;
+  box-shadow: 0 0 0 0 rgba(57,211,83,0.6);
+  animation: dotBlink 2s ease-in-out infinite;
+}
+
+/* ===== NAV PILL INDICATOR ===== */
+
+.nav-pill.active {
+  position: relative;
+}
+.nav-pill.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px; left: 50%; transform: translateX(-50%);
+  width: 4px; height: 4px;
+  background: var(--cyan);
+  border-radius: 50%;
+}
+
+/* ===== SECTION TRANSITIONS ===== */
+
+.section {
+  transition: opacity 0.4s ease;
+}
+
+/* ===== CONTACT FORM FOCUS ===== */
+
+.form-group input:focus,
+.form-group textarea:focus {
+  box-shadow: 0 0 0 3px rgba(0,212,255,0.15);
+}
+
+/* ===== BTN RIPPLE ===== */
+
+.btn {
+  overflow: hidden;
+  position: relative;
+}
+.btn::after {
+  content: '';
+  position: absolute;
+  inset: 50%;
+  background: rgba(255,255,255,0.15);
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  transition: transform 0.5s ease, opacity 0.5s ease;
+  opacity: 0;
+}
+.btn:active::after {
+  transform: translate(-50%, -50%) scale(3);
+  opacity: 1;
+  transition: 0s;
+}
+
+/* ===== SCROLL PROGRESS BAR ===== */
+
+.scroll-bar {
+  position: fixed;
+  top: 0; left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--cyan), var(--accent));
+  width: 0%;
+  z-index: 9999;
+  transition: width 0.1s linear;
+  box-shadow: 0 0 10px var(--cyan-glow);
+}
+
+/* ===== GLITCH EFFECT (name hover) ===== */
+
+.hero-name:hover .name-accent {
+  animation: glitch 0.4s steps(2) forwards;
+}
+@keyframes glitch {
+  0%   { text-shadow: 2px 0 var(--accent), -2px 0 var(--cyan); }
+  25%  { text-shadow: -2px 0 var(--accent), 2px 0 var(--cyan); }
+  50%  { text-shadow: 2px 2px var(--accent), -2px -2px var(--cyan); }
+  75%  { text-shadow: -2px -2px var(--accent), 2px 2px var(--cyan); }
+  100% { text-shadow: none; }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .cards-grid { grid-template-columns: 1fr; }
+  .skills-tabs { border-radius: 12px; }
+  .occ-timeline { padding-left: 24px; }
+}
