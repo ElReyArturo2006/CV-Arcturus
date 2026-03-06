@@ -1,9 +1,9 @@
-# CV Pablo Ruíz Méndez
+# CV Edwin Arturo rebollar Contreras
 
 ## 📁 Estructura de carpetas
 
 ```
-cv-pablo/
+cv-arturo/
 ├── index.html          ← Página principal del CV
 ├── css/
 │   ├── style.css       ← Estilos base: layout, colores, componentes
@@ -11,7 +11,7 @@ cv-pablo/
 ├── js/
 │   └── main.js         ← Toda la interactividad y efectos JS
 ├── assets/
-│   └── pablo.jpg       ← Foto de perfil
+│   └── arturo.jpg       ← Foto de perfil
 └── README.md
 ```
 
